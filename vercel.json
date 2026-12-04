@@ -1,1 +1,6 @@
-{}
+{
+  "redirects": [
+    { "source": "/tegn", "destination": "https://strombraaten.github.io/ask/", "permanent": false },
+    { "source": "/tegn/", "destination": "https://strombraaten.github.io/ask/", "permanent": false }
+  ]
+}
