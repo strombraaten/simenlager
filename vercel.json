@@ -1,6 +1,10 @@
 {
   "redirects": [
     { "source": "/tegn", "destination": "https://strombraaten.github.io/ask/", "permanent": false },
-    { "source": "/tegn/", "destination": "https://strombraaten.github.io/ask/", "permanent": false }
+    { "source": "/tegn/", "destination": "https://strombraaten.github.io/ask/", "permanent": false },
+    { "source": "/ask", "destination": "https://strombraaten.github.io/ask/", "permanent": false },
+    { "source": "/ask/", "destination": "https://strombraaten.github.io/ask/", "permanent": false },
+    { "source": "/ASK", "destination": "https://strombraaten.github.io/ask/", "permanent": false },
+    { "source": "/ASK/", "destination": "https://strombraaten.github.io/ask/", "permanent": false }
   ]
 }
